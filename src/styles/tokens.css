@@ -1,0 +1,65 @@
+:root {
+  /* Deep Navy & Charcoal Palette */
+  --bg-canvas: #07080f;
+  --bg-elevated: #0c0f1a;
+  --bg-surface: #111525;
+  --bg-surface-hover: #171c30;
+  --bg-glass: rgba(9, 11, 20, 0.78);
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-accent: rgba(139, 92, 246, 0.42);
+
+  /* Text */
+  --text-primary: #f4f6fc;
+  --text-secondary: #a6b0c7;
+  --text-muted: #707c96;
+
+  /* Elegant Purple, Violet & Blue Accents */
+  --accent-purple: #a78bfa;
+  --accent-violet: #8b5cf6;
+  --accent-indigo: #6366f1;
+  --accent-blue: #60a5fa;
+  --accent-sky: #38bdf8;
+  --accent-emerald: #34d399;
+  --accent-rose: #fb7185;
+
+  --gradient-accent: linear-gradient(135deg, #a78bfa 0%, #6366f1 48%, #60a5fa 100%);
+  --gradient-subtle: linear-gradient(
+    135deg,
+    rgba(139, 92, 246, 0.14) 0%,
+    rgba(96, 165, 250, 0.08) 100%
+  );
+  --gradient-surface: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.038) 0%,
+    rgba(255, 255, 255, 0.01) 100%
+  );
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1120px;
+  --nav-height: 74px;
+  --section-py: clamp(4.25rem, 7.5vw, 6.5rem);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 22px 54px -26px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 42px -12px rgba(139, 92, 246, 0.4);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t-base: 280ms;
+  --t-slow: 520ms;
+}
